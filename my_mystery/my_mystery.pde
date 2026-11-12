@@ -1,0 +1,13 @@
+size(200,200);
+background(100,0,200);
+fill(255);
+rect(50,50,100,100);
+noStroke();
+fill(255,0,0);
+ellipse(50,50,40,40);
+fill(0,255,0);
+ellipse(150,50,40,40);
+fill(0,0,255);
+ellipse(150,150,40,40);
+fill(0);
+ellipse(50,150,40,40);
