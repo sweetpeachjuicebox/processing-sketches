@@ -1,0 +1,14 @@
+size(200,200);
+noStroke();
+fill(135,206,255);
+rect(0,0,200,140);
+fill(0,200,0);
+rect(0,140,200,20);
+fill(123, 63, 0);
+rect(0,160,200,40);
+strokeWeight(5);
+stroke(255,210,0);
+noFill();
+ellipse(100,60,40,40);
+ellipse(40,100,40,40);
+ellipse(160,100,40,40);
