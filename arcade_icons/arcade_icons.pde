@@ -35,4 +35,14 @@ rect(115,215,50,20);
 fill(255,165,0);
 ellipse(100,300,150,100);
 // My icon (bottom-right quarter)
-//test
+fill(0,130,0);
+ellipse(300,290,120,130);
+fill(0);
+rect(200,300,300,300);
+fill(0,110,0);
+ellipse(300,300,120,50);
+fill(0);
+ellipse(300,300,100,40);
+fill(0,110,0);
+rect(240,300,10,60);
+rect(350,300,10,60);
