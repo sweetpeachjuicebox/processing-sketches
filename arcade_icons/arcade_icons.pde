@@ -46,3 +46,4 @@ ellipse(300,300,100,40);
 fill(0,110,0);
 rect(240,300,10,60);
 rect(350,300,10,60);
+save("arcade_icons.png");
