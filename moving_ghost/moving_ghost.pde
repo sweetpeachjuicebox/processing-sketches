@@ -1,4 +1,5 @@
 int ghostX = 100;
+int ghostY = 80;
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
 // By: your name
@@ -9,15 +10,15 @@ noStroke();
 
 // Ghost
 fill(255, 0, 0);
-ellipse(ghostX, 80, 100, 100);               // dome
-rect(ghostX - 50, 80, 100, 70);                   // body
+ellipse(ghostX, ghostY, 100, 100);               // dome
+rect(ghostX - 50, ghostY, 100, 70);                   // body
 fill(0);                                  // cover-ups: the wavy bottom
-triangle(ghostX - 37, 150, ghostX - 25, 135, ghostX - 13, 150);
-triangle(ghostX - 12, 150, ghostX, 135, ghostX + 12, 150);
-triangle(ghostX + 13, 150, ghostX + 25, 135, ghostX + 37, 150);
+triangle(ghostX - 37, ghostY + 70, ghostX - 25, ghostY + 55, ghostX - 13, ghostY + 70);
+triangle(ghostX - 12, ghostY + 70, ghostX, ghostY + 55, ghostX + 12, ghostY + 70);
+triangle(ghostX + 13, ghostY + 70, ghostX + 25, ghostY + 55, ghostX + 37, ghostY + 70);
 fill(255);                                // eyes
-ellipse(ghostX - 18, 85, 26, 32);
-ellipse(ghostX + 18, 85, 26, 32);
+ellipse(ghostX - 18, ghostY + 5, 26, 32);
+ellipse(ghostX + 18, ghostY + 5, 26, 32);
 fill(0, 0, 255);                          // pupils
-ellipse(ghostX - 12, 90, 12, 14);
-ellipse(ghostX + 24, 90, 12, 14);
+ellipse(ghostX - 12, ghostY + 10, 12, 14);
+ellipse(ghostX + 24, ghostY + 10, 12, 14);
