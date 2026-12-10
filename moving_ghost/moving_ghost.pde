@@ -1,8 +1,9 @@
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
 // By: your name
-int ghostX = 50;
-int ghostY = 150;
+// Data dictionary
+int ghostX = 50;    // x of the dome's center, in pixels: 50 to 350
+int ghostY = 330;
 int speed = 3;
 
 void setup() {
@@ -26,6 +27,6 @@ void draw() {
   fill(0, 0, 255);                          // pupils
   ellipse(ghostX - 12, ghostY + 10, 12, 14);
   ellipse(ghostX + 24, ghostY + 10, 12, 14);
-  ghostX = min(ghostX + 2, width - 50);
+  ghostX = min(ghostX + speed, width - 50);
   println("ghostX is " + ghostX);
 }
