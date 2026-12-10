@@ -1,12 +1,12 @@
-int ghostX = mouseX;
-int ghostY = mouseY;
 // moving_ghost.pde
 // A ghost that moves, drawn with variables
 // By: your name
+int ghostX = 50;
+int ghostY = 150;
+int speed = 3;
 
 void setup() {
   size(400, 400);
-  background(0);
   noStroke();
 }
 
@@ -26,4 +26,6 @@ void draw() {
   fill(0, 0, 255);                          // pupils
   ellipse(ghostX - 12, ghostY + 10, 12, 14);
   ellipse(ghostX + 24, ghostY + 10, 12, 14);
+  ghostX = min(ghostX + 2, width - 50);
+  println("ghostX is " + ghostX);
 }
